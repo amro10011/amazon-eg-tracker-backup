@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:47:09.464447+00:00",
+  "generated_at": "2026-12-11T22:47:11.475200+00:00",
   "files": [
     {
       "name": "amazon-4000-store.json",
@@ -8,8 +8,8 @@
     },
     {
       "name": "cookers-store.json",
-      "size": 931033,
-      "sha256": "3e68e1bbbfefd743f61273174e3d703621a7ff91454fe74dbf6d6677b8d7f534"
+      "size": 931544,
+      "sha256": "332439c7049646fb5c1d3e87d4afff46c1f599999ee17f26e7115396f77a8e02"
     }
   ]
 }
