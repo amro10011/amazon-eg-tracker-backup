@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13T10:47:09.181763+00:00",
+  "generated_at": "2026-12-13T16:47:09.318393+00:00",
   "files": [
     {
       "name": "amazon-4000-store.json",
-      "size": 32439552,
-      "sha256": "b47d71ba145025ad07b1f1d98b2a08b148d6a8fc14e77764b41e20e88aec199e"
+      "size": 32564275,
+      "sha256": "f93ccfa9989eccecd0ae98d03ca8548cd273f0ec94a39a49bdbb3b3febf21fd7"
     },
     {
       "name": "cookers-store.json",
-      "size": 937167,
-      "sha256": "7e8b0f6810f8f342ee2405b0206e3fcb546f3f037b525d327b29b37e448d41fd"
+      "size": 937287,
+      "sha256": "c9abe4b4f6c4902f66d171013112193df29132985c0b346ce88f95c7edf13354"
     }
   ]
 }
